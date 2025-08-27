@@ -1,0 +1,217 @@
+# Markdown Syntax Sample
+
+This document demonstrates the most commonly used Markdown formatting syntax.
+
+## Headers
+
+# Header 1
+## Header 2
+### Header 3
+#### Header 4
+##### Header 5
+###### Header 6
+
+Alternatively, you can use underline syntax for H1 and H2:
+
+Header 1
+========
+
+Header 2
+--------
+
+## Text Formatting
+
+**Bold text** or __bold text__
+
+*Italic text* or _italic text_
+
+***Bold and italic*** or ___bold and italic___
+
+~~Strikethrough text~~
+
+`Inline code`
+
+## Lists
+
+### Unordered Lists
+
+- Item 1
+- Item 2
+  - Nested item 2.1
+  - Nested item 2.2
+    - Double nested item
+- Item 3
+
+You can also use `*` or `+` instead of `-`:
+
+* Item A
+* Item B
++ Item C
+
+### Ordered Lists
+
+1. First item
+2. Second item
+   1. Nested numbered item
+   2. Another nested item
+3. Third item
+
+## Links
+
+[Link text](https://example.com)
+
+[Link with title](https://example.com "This is a title")
+
+[Reference-style link][reference]
+
+[reference]: https://example.com "Reference link title"
+
+Direct link: <https://example.com>
+
+Email link: <email@example.com>
+
+## Images
+
+![Alt text](https://via.placeholder.com/150 "Image title")
+
+![Alt text][image-reference]
+
+[image-reference]: https://via.placeholder.com/300x200 "Reference image"
+
+## Code
+
+### Inline Code
+
+Use backticks for `inline code`.
+
+### Code Blocks
+
+```
+Basic code block
+No syntax highlighting
+```
+
+```python
+# Python code block with syntax highlighting
+def hello_world():
+    print("Hello, World!")
+
+hello_world()
+```
+
+```javascript
+// JavaScript example
+function greet(name) {
+    return `Hello, ${name}!`;
+}
+
+console.log(greet("World"));
+```
+
+Indented code block (4 spaces or 1 tab):
+
+    This is also a code block
+    Created with indentation
+
+## Tables
+
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Row 1    | Data 1   | Data 2   |
+| Row 2    | Data 3   | Data 4   |
+
+### Table Alignment
+
+| Left Aligned | Center Aligned | Right Aligned |
+|:-------------|:--------------:|--------------:|
+| Left         | Center         | Right         |
+| Text         | Text           | Text          |
+
+## Blockquotes
+
+> This is a blockquote.
+> It can span multiple lines.
+>
+> > This is a nested blockquote.
+>
+> Back to the first level.
+
+## Horizontal Rules
+
+You can create horizontal rules with three or more:
+
+---
+
+Hyphens
+
+***
+
+Asterisks
+
+___
+
+Underscores
+
+## Line Breaks
+
+To create a line break, end a line with two spaces  
+and then start a new line.
+
+Or leave a blank line between paragraphs.
+
+This is a new paragraph.
+
+## Escaping Characters
+
+To display literal characters that have special meaning in Markdown, escape them with backslashes:
+
+\* This asterisk is displayed literally
+
+\` This backtick is displayed literally
+
+\# This hash is displayed literally
+
+## Task Lists (GitHub Flavored Markdown)
+
+- [x] Completed task
+- [ ] Incomplete task
+- [ ] Another incomplete task
+
+## Footnotes
+
+Here's a sentence with a footnote[^1].
+
+And here's another with a different footnote[^note].
+
+[^1]: This is the first footnote.
+
+[^note]: This is a named footnote with more details.
+
+## Abbreviations
+
+*[HTML]: HyperText Markup Language
+*[CSS]: Cascading Style Sheets
+
+HTML and CSS are fundamental web technologies.
+
+## Definition Lists
+
+Term 1
+:   Definition for term 1
+
+Term 2
+:   Definition for term 2
+:   Another definition for term 2
+
+## Math (if supported)
+
+Inline math: $E = mc^2$
+
+Block math:
+$$
+\sum_{i=1}^{n} x_i = x_1 + x_2 + \cdots + x_n
+$$
+
+---
+
+This sample covers the most commonly used Markdown syntax. Different Markdown processors may support additional features or have slight variations in implementation.
